@@ -1,0 +1,139 @@
+{
+  "source_sheet": "C:\\Users\\47975\\Desktop\\ppt\\murasame-pet\\actions\\murasame-pet-action-sheet-transparent.png",
+  "grid": {
+    "columns": 4,
+    "rows": 2,
+    "width": 1254,
+    "height": 1254
+  },
+  "sprites": [
+    {
+      "index": 1,
+      "name": "idle_standing",
+      "cell_file": "C:\\Users\\47975\\Desktop\\ppt\\murasame-pet\\actions\\cells\\01_idle_standing.png",
+      "trimmed_file": "C:\\Users\\47975\\Desktop\\ppt\\murasame-pet\\actions\\trimmed\\01_idle_standing.png",
+      "sheet_box": [
+        0,
+        0,
+        314,
+        627
+      ],
+      "trimmed_size": [
+        312,
+        410
+      ]
+    },
+    {
+      "index": 2,
+      "name": "walk_step",
+      "cell_file": "C:\\Users\\47975\\Desktop\\ppt\\murasame-pet\\actions\\cells\\02_walk_step.png",
+      "trimmed_file": "C:\\Users\\47975\\Desktop\\ppt\\murasame-pet\\actions\\trimmed\\02_walk_step.png",
+      "sheet_box": [
+        314,
+        0,
+        627,
+        627
+      ],
+      "trimmed_size": [
+        310,
+        404
+      ]
+    },
+    {
+      "index": 3,
+      "name": "hover_floating",
+      "cell_file": "C:\\Users\\47975\\Desktop\\ppt\\murasame-pet\\actions\\cells\\03_hover_floating.png",
+      "trimmed_file": "C:\\Users\\47975\\Desktop\\ppt\\murasame-pet\\actions\\trimmed\\03_hover_floating.png",
+      "sheet_box": [
+        627,
+        0,
+        940,
+        627
+      ],
+      "trimmed_size": [
+        313,
+        400
+      ]
+    },
+    {
+      "index": 4,
+      "name": "wave",
+      "cell_file": "C:\\Users\\47975\\Desktop\\ppt\\murasame-pet\\actions\\cells\\04_wave.png",
+      "trimmed_file": "C:\\Users\\47975\\Desktop\\ppt\\murasame-pet\\actions\\trimmed\\04_wave.png",
+      "sheet_box": [
+        940,
+        0,
+        1254,
+        627
+      ],
+      "trimmed_size": [
+        313,
+        407
+      ]
+    },
+    {
+      "index": 5,
+      "name": "annoyed_puffed_cheeks",
+      "cell_file": "C:\\Users\\47975\\Desktop\\ppt\\murasame-pet\\actions\\cells\\05_annoyed_puffed_cheeks.png",
+      "trimmed_file": "C:\\Users\\47975\\Desktop\\ppt\\murasame-pet\\actions\\trimmed\\05_annoyed_puffed_cheeks.png",
+      "sheet_box": [
+        0,
+        627,
+        314,
+        1254
+      ],
+      "trimmed_size": [
+        314,
+        408
+      ]
+    },
+    {
+      "index": 6,
+      "name": "surprised",
+      "cell_file": "C:\\Users\\47975\\Desktop\\ppt\\murasame-pet\\actions\\cells\\06_surprised.png",
+      "trimmed_file": "C:\\Users\\47975\\Desktop\\ppt\\murasame-pet\\actions\\trimmed\\06_surprised.png",
+      "sheet_box": [
+        314,
+        627,
+        627,
+        1254
+      ],
+      "trimmed_size": [
+        313,
+        418
+      ]
+    },
+    {
+      "index": 7,
+      "name": "sleepy_sitting",
+      "cell_file": "C:\\Users\\47975\\Desktop\\ppt\\murasame-pet\\actions\\cells\\07_sleepy_sitting.png",
+      "trimmed_file": "C:\\Users\\47975\\Desktop\\ppt\\murasame-pet\\actions\\trimmed\\07_sleepy_sitting.png",
+      "sheet_box": [
+        627,
+        627,
+        940,
+        1254
+      ],
+      "trimmed_size": [
+        313,
+        356
+      ]
+    },
+    {
+      "index": 8,
+      "name": "clicked_happy_reaction",
+      "cell_file": "C:\\Users\\47975\\Desktop\\ppt\\murasame-pet\\actions\\cells\\08_clicked_happy_reaction.png",
+      "trimmed_file": "C:\\Users\\47975\\Desktop\\ppt\\murasame-pet\\actions\\trimmed\\08_clicked_happy_reaction.png",
+      "sheet_box": [
+        940,
+        627,
+        1254,
+        1254
+      ],
+      "trimmed_size": [
+        312,
+        399
+      ]
+    }
+  ]
+}

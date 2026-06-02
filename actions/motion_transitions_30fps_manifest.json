@@ -1,0 +1,1023 @@
+{
+  "fps": 30,
+  "transition_seconds": 0.4,
+  "canvas": [
+    410,
+    514
+  ],
+  "anchor": [
+    205,
+    257
+  ],
+  "mode": "pose-motion, center locked, no alpha crossfade",
+  "transitions": [
+    {
+      "from": "idle",
+      "to": "walk",
+      "frames": [
+        "motion_transitions_30fps/idle_to_walk/frame_00.png",
+        "motion_transitions_30fps/idle_to_walk/frame_01.png",
+        "motion_transitions_30fps/idle_to_walk/frame_02.png",
+        "motion_transitions_30fps/idle_to_walk/frame_03.png",
+        "motion_transitions_30fps/idle_to_walk/frame_04.png",
+        "motion_transitions_30fps/idle_to_walk/frame_05.png",
+        "motion_transitions_30fps/idle_to_walk/frame_06.png",
+        "motion_transitions_30fps/idle_to_walk/frame_07.png",
+        "motion_transitions_30fps/idle_to_walk/frame_08.png",
+        "motion_transitions_30fps/idle_to_walk/frame_09.png",
+        "motion_transitions_30fps/idle_to_walk/frame_10.png",
+        "motion_transitions_30fps/idle_to_walk/frame_11.png"
+      ]
+    },
+    {
+      "from": "idle",
+      "to": "hover",
+      "frames": [
+        "motion_transitions_30fps/idle_to_hover/frame_00.png",
+        "motion_transitions_30fps/idle_to_hover/frame_01.png",
+        "motion_transitions_30fps/idle_to_hover/frame_02.png",
+        "motion_transitions_30fps/idle_to_hover/frame_03.png",
+        "motion_transitions_30fps/idle_to_hover/frame_04.png",
+        "motion_transitions_30fps/idle_to_hover/frame_05.png",
+        "motion_transitions_30fps/idle_to_hover/frame_06.png",
+        "motion_transitions_30fps/idle_to_hover/frame_07.png",
+        "motion_transitions_30fps/idle_to_hover/frame_08.png",
+        "motion_transitions_30fps/idle_to_hover/frame_09.png",
+        "motion_transitions_30fps/idle_to_hover/frame_10.png",
+        "motion_transitions_30fps/idle_to_hover/frame_11.png"
+      ]
+    },
+    {
+      "from": "idle",
+      "to": "wave",
+      "frames": [
+        "motion_transitions_30fps/idle_to_wave/frame_00.png",
+        "motion_transitions_30fps/idle_to_wave/frame_01.png",
+        "motion_transitions_30fps/idle_to_wave/frame_02.png",
+        "motion_transitions_30fps/idle_to_wave/frame_03.png",
+        "motion_transitions_30fps/idle_to_wave/frame_04.png",
+        "motion_transitions_30fps/idle_to_wave/frame_05.png",
+        "motion_transitions_30fps/idle_to_wave/frame_06.png",
+        "motion_transitions_30fps/idle_to_wave/frame_07.png",
+        "motion_transitions_30fps/idle_to_wave/frame_08.png",
+        "motion_transitions_30fps/idle_to_wave/frame_09.png",
+        "motion_transitions_30fps/idle_to_wave/frame_10.png",
+        "motion_transitions_30fps/idle_to_wave/frame_11.png"
+      ]
+    },
+    {
+      "from": "idle",
+      "to": "annoyed",
+      "frames": [
+        "motion_transitions_30fps/idle_to_annoyed/frame_00.png",
+        "motion_transitions_30fps/idle_to_annoyed/frame_01.png",
+        "motion_transitions_30fps/idle_to_annoyed/frame_02.png",
+        "motion_transitions_30fps/idle_to_annoyed/frame_03.png",
+        "motion_transitions_30fps/idle_to_annoyed/frame_04.png",
+        "motion_transitions_30fps/idle_to_annoyed/frame_05.png",
+        "motion_transitions_30fps/idle_to_annoyed/frame_06.png",
+        "motion_transitions_30fps/idle_to_annoyed/frame_07.png",
+        "motion_transitions_30fps/idle_to_annoyed/frame_08.png",
+        "motion_transitions_30fps/idle_to_annoyed/frame_09.png",
+        "motion_transitions_30fps/idle_to_annoyed/frame_10.png",
+        "motion_transitions_30fps/idle_to_annoyed/frame_11.png"
+      ]
+    },
+    {
+      "from": "idle",
+      "to": "surprised",
+      "frames": [
+        "motion_transitions_30fps/idle_to_surprised/frame_00.png",
+        "motion_transitions_30fps/idle_to_surprised/frame_01.png",
+        "motion_transitions_30fps/idle_to_surprised/frame_02.png",
+        "motion_transitions_30fps/idle_to_surprised/frame_03.png",
+        "motion_transitions_30fps/idle_to_surprised/frame_04.png",
+        "motion_transitions_30fps/idle_to_surprised/frame_05.png",
+        "motion_transitions_30fps/idle_to_surprised/frame_06.png",
+        "motion_transitions_30fps/idle_to_surprised/frame_07.png",
+        "motion_transitions_30fps/idle_to_surprised/frame_08.png",
+        "motion_transitions_30fps/idle_to_surprised/frame_09.png",
+        "motion_transitions_30fps/idle_to_surprised/frame_10.png",
+        "motion_transitions_30fps/idle_to_surprised/frame_11.png"
+      ]
+    },
+    {
+      "from": "idle",
+      "to": "sleepy",
+      "frames": [
+        "motion_transitions_30fps/idle_to_sleepy/frame_00.png",
+        "motion_transitions_30fps/idle_to_sleepy/frame_01.png",
+        "motion_transitions_30fps/idle_to_sleepy/frame_02.png",
+        "motion_transitions_30fps/idle_to_sleepy/frame_03.png",
+        "motion_transitions_30fps/idle_to_sleepy/frame_04.png",
+        "motion_transitions_30fps/idle_to_sleepy/frame_05.png",
+        "motion_transitions_30fps/idle_to_sleepy/frame_06.png",
+        "motion_transitions_30fps/idle_to_sleepy/frame_07.png",
+        "motion_transitions_30fps/idle_to_sleepy/frame_08.png",
+        "motion_transitions_30fps/idle_to_sleepy/frame_09.png",
+        "motion_transitions_30fps/idle_to_sleepy/frame_10.png",
+        "motion_transitions_30fps/idle_to_sleepy/frame_11.png"
+      ]
+    },
+    {
+      "from": "idle",
+      "to": "happy",
+      "frames": [
+        "motion_transitions_30fps/idle_to_happy/frame_00.png",
+        "motion_transitions_30fps/idle_to_happy/frame_01.png",
+        "motion_transitions_30fps/idle_to_happy/frame_02.png",
+        "motion_transitions_30fps/idle_to_happy/frame_03.png",
+        "motion_transitions_30fps/idle_to_happy/frame_04.png",
+        "motion_transitions_30fps/idle_to_happy/frame_05.png",
+        "motion_transitions_30fps/idle_to_happy/frame_06.png",
+        "motion_transitions_30fps/idle_to_happy/frame_07.png",
+        "motion_transitions_30fps/idle_to_happy/frame_08.png",
+        "motion_transitions_30fps/idle_to_happy/frame_09.png",
+        "motion_transitions_30fps/idle_to_happy/frame_10.png",
+        "motion_transitions_30fps/idle_to_happy/frame_11.png"
+      ]
+    },
+    {
+      "from": "walk",
+      "to": "idle",
+      "frames": [
+        "motion_transitions_30fps/walk_to_idle/frame_00.png",
+        "motion_transitions_30fps/walk_to_idle/frame_01.png",
+        "motion_transitions_30fps/walk_to_idle/frame_02.png",
+        "motion_transitions_30fps/walk_to_idle/frame_03.png",
+        "motion_transitions_30fps/walk_to_idle/frame_04.png",
+        "motion_transitions_30fps/walk_to_idle/frame_05.png",
+        "motion_transitions_30fps/walk_to_idle/frame_06.png",
+        "motion_transitions_30fps/walk_to_idle/frame_07.png",
+        "motion_transitions_30fps/walk_to_idle/frame_08.png",
+        "motion_transitions_30fps/walk_to_idle/frame_09.png",
+        "motion_transitions_30fps/walk_to_idle/frame_10.png",
+        "motion_transitions_30fps/walk_to_idle/frame_11.png"
+      ]
+    },
+    {
+      "from": "walk",
+      "to": "hover",
+      "frames": [
+        "motion_transitions_30fps/walk_to_hover/frame_00.png",
+        "motion_transitions_30fps/walk_to_hover/frame_01.png",
+        "motion_transitions_30fps/walk_to_hover/frame_02.png",
+        "motion_transitions_30fps/walk_to_hover/frame_03.png",
+        "motion_transitions_30fps/walk_to_hover/frame_04.png",
+        "motion_transitions_30fps/walk_to_hover/frame_05.png",
+        "motion_transitions_30fps/walk_to_hover/frame_06.png",
+        "motion_transitions_30fps/walk_to_hover/frame_07.png",
+        "motion_transitions_30fps/walk_to_hover/frame_08.png",
+        "motion_transitions_30fps/walk_to_hover/frame_09.png",
+        "motion_transitions_30fps/walk_to_hover/frame_10.png",
+        "motion_transitions_30fps/walk_to_hover/frame_11.png"
+      ]
+    },
+    {
+      "from": "walk",
+      "to": "wave",
+      "frames": [
+        "motion_transitions_30fps/walk_to_wave/frame_00.png",
+        "motion_transitions_30fps/walk_to_wave/frame_01.png",
+        "motion_transitions_30fps/walk_to_wave/frame_02.png",
+        "motion_transitions_30fps/walk_to_wave/frame_03.png",
+        "motion_transitions_30fps/walk_to_wave/frame_04.png",
+        "motion_transitions_30fps/walk_to_wave/frame_05.png",
+        "motion_transitions_30fps/walk_to_wave/frame_06.png",
+        "motion_transitions_30fps/walk_to_wave/frame_07.png",
+        "motion_transitions_30fps/walk_to_wave/frame_08.png",
+        "motion_transitions_30fps/walk_to_wave/frame_09.png",
+        "motion_transitions_30fps/walk_to_wave/frame_10.png",
+        "motion_transitions_30fps/walk_to_wave/frame_11.png"
+      ]
+    },
+    {
+      "from": "walk",
+      "to": "annoyed",
+      "frames": [
+        "motion_transitions_30fps/walk_to_annoyed/frame_00.png",
+        "motion_transitions_30fps/walk_to_annoyed/frame_01.png",
+        "motion_transitions_30fps/walk_to_annoyed/frame_02.png",
+        "motion_transitions_30fps/walk_to_annoyed/frame_03.png",
+        "motion_transitions_30fps/walk_to_annoyed/frame_04.png",
+        "motion_transitions_30fps/walk_to_annoyed/frame_05.png",
+        "motion_transitions_30fps/walk_to_annoyed/frame_06.png",
+        "motion_transitions_30fps/walk_to_annoyed/frame_07.png",
+        "motion_transitions_30fps/walk_to_annoyed/frame_08.png",
+        "motion_transitions_30fps/walk_to_annoyed/frame_09.png",
+        "motion_transitions_30fps/walk_to_annoyed/frame_10.png",
+        "motion_transitions_30fps/walk_to_annoyed/frame_11.png"
+      ]
+    },
+    {
+      "from": "walk",
+      "to": "surprised",
+      "frames": [
+        "motion_transitions_30fps/walk_to_surprised/frame_00.png",
+        "motion_transitions_30fps/walk_to_surprised/frame_01.png",
+        "motion_transitions_30fps/walk_to_surprised/frame_02.png",
+        "motion_transitions_30fps/walk_to_surprised/frame_03.png",
+        "motion_transitions_30fps/walk_to_surprised/frame_04.png",
+        "motion_transitions_30fps/walk_to_surprised/frame_05.png",
+        "motion_transitions_30fps/walk_to_surprised/frame_06.png",
+        "motion_transitions_30fps/walk_to_surprised/frame_07.png",
+        "motion_transitions_30fps/walk_to_surprised/frame_08.png",
+        "motion_transitions_30fps/walk_to_surprised/frame_09.png",
+        "motion_transitions_30fps/walk_to_surprised/frame_10.png",
+        "motion_transitions_30fps/walk_to_surprised/frame_11.png"
+      ]
+    },
+    {
+      "from": "walk",
+      "to": "sleepy",
+      "frames": [
+        "motion_transitions_30fps/walk_to_sleepy/frame_00.png",
+        "motion_transitions_30fps/walk_to_sleepy/frame_01.png",
+        "motion_transitions_30fps/walk_to_sleepy/frame_02.png",
+        "motion_transitions_30fps/walk_to_sleepy/frame_03.png",
+        "motion_transitions_30fps/walk_to_sleepy/frame_04.png",
+        "motion_transitions_30fps/walk_to_sleepy/frame_05.png",
+        "motion_transitions_30fps/walk_to_sleepy/frame_06.png",
+        "motion_transitions_30fps/walk_to_sleepy/frame_07.png",
+        "motion_transitions_30fps/walk_to_sleepy/frame_08.png",
+        "motion_transitions_30fps/walk_to_sleepy/frame_09.png",
+        "motion_transitions_30fps/walk_to_sleepy/frame_10.png",
+        "motion_transitions_30fps/walk_to_sleepy/frame_11.png"
+      ]
+    },
+    {
+      "from": "walk",
+      "to": "happy",
+      "frames": [
+        "motion_transitions_30fps/walk_to_happy/frame_00.png",
+        "motion_transitions_30fps/walk_to_happy/frame_01.png",
+        "motion_transitions_30fps/walk_to_happy/frame_02.png",
+        "motion_transitions_30fps/walk_to_happy/frame_03.png",
+        "motion_transitions_30fps/walk_to_happy/frame_04.png",
+        "motion_transitions_30fps/walk_to_happy/frame_05.png",
+        "motion_transitions_30fps/walk_to_happy/frame_06.png",
+        "motion_transitions_30fps/walk_to_happy/frame_07.png",
+        "motion_transitions_30fps/walk_to_happy/frame_08.png",
+        "motion_transitions_30fps/walk_to_happy/frame_09.png",
+        "motion_transitions_30fps/walk_to_happy/frame_10.png",
+        "motion_transitions_30fps/walk_to_happy/frame_11.png"
+      ]
+    },
+    {
+      "from": "hover",
+      "to": "idle",
+      "frames": [
+        "motion_transitions_30fps/hover_to_idle/frame_00.png",
+        "motion_transitions_30fps/hover_to_idle/frame_01.png",
+        "motion_transitions_30fps/hover_to_idle/frame_02.png",
+        "motion_transitions_30fps/hover_to_idle/frame_03.png",
+        "motion_transitions_30fps/hover_to_idle/frame_04.png",
+        "motion_transitions_30fps/hover_to_idle/frame_05.png",
+        "motion_transitions_30fps/hover_to_idle/frame_06.png",
+        "motion_transitions_30fps/hover_to_idle/frame_07.png",
+        "motion_transitions_30fps/hover_to_idle/frame_08.png",
+        "motion_transitions_30fps/hover_to_idle/frame_09.png",
+        "motion_transitions_30fps/hover_to_idle/frame_10.png",
+        "motion_transitions_30fps/hover_to_idle/frame_11.png"
+      ]
+    },
+    {
+      "from": "hover",
+      "to": "walk",
+      "frames": [
+        "motion_transitions_30fps/hover_to_walk/frame_00.png",
+        "motion_transitions_30fps/hover_to_walk/frame_01.png",
+        "motion_transitions_30fps/hover_to_walk/frame_02.png",
+        "motion_transitions_30fps/hover_to_walk/frame_03.png",
+        "motion_transitions_30fps/hover_to_walk/frame_04.png",
+        "motion_transitions_30fps/hover_to_walk/frame_05.png",
+        "motion_transitions_30fps/hover_to_walk/frame_06.png",
+        "motion_transitions_30fps/hover_to_walk/frame_07.png",
+        "motion_transitions_30fps/hover_to_walk/frame_08.png",
+        "motion_transitions_30fps/hover_to_walk/frame_09.png",
+        "motion_transitions_30fps/hover_to_walk/frame_10.png",
+        "motion_transitions_30fps/hover_to_walk/frame_11.png"
+      ]
+    },
+    {
+      "from": "hover",
+      "to": "wave",
+      "frames": [
+        "motion_transitions_30fps/hover_to_wave/frame_00.png",
+        "motion_transitions_30fps/hover_to_wave/frame_01.png",
+        "motion_transitions_30fps/hover_to_wave/frame_02.png",
+        "motion_transitions_30fps/hover_to_wave/frame_03.png",
+        "motion_transitions_30fps/hover_to_wave/frame_04.png",
+        "motion_transitions_30fps/hover_to_wave/frame_05.png",
+        "motion_transitions_30fps/hover_to_wave/frame_06.png",
+        "motion_transitions_30fps/hover_to_wave/frame_07.png",
+        "motion_transitions_30fps/hover_to_wave/frame_08.png",
+        "motion_transitions_30fps/hover_to_wave/frame_09.png",
+        "motion_transitions_30fps/hover_to_wave/frame_10.png",
+        "motion_transitions_30fps/hover_to_wave/frame_11.png"
+      ]
+    },
+    {
+      "from": "hover",
+      "to": "annoyed",
+      "frames": [
+        "motion_transitions_30fps/hover_to_annoyed/frame_00.png",
+        "motion_transitions_30fps/hover_to_annoyed/frame_01.png",
+        "motion_transitions_30fps/hover_to_annoyed/frame_02.png",
+        "motion_transitions_30fps/hover_to_annoyed/frame_03.png",
+        "motion_transitions_30fps/hover_to_annoyed/frame_04.png",
+        "motion_transitions_30fps/hover_to_annoyed/frame_05.png",
+        "motion_transitions_30fps/hover_to_annoyed/frame_06.png",
+        "motion_transitions_30fps/hover_to_annoyed/frame_07.png",
+        "motion_transitions_30fps/hover_to_annoyed/frame_08.png",
+        "motion_transitions_30fps/hover_to_annoyed/frame_09.png",
+        "motion_transitions_30fps/hover_to_annoyed/frame_10.png",
+        "motion_transitions_30fps/hover_to_annoyed/frame_11.png"
+      ]
+    },
+    {
+      "from": "hover",
+      "to": "surprised",
+      "frames": [
+        "motion_transitions_30fps/hover_to_surprised/frame_00.png",
+        "motion_transitions_30fps/hover_to_surprised/frame_01.png",
+        "motion_transitions_30fps/hover_to_surprised/frame_02.png",
+        "motion_transitions_30fps/hover_to_surprised/frame_03.png",
+        "motion_transitions_30fps/hover_to_surprised/frame_04.png",
+        "motion_transitions_30fps/hover_to_surprised/frame_05.png",
+        "motion_transitions_30fps/hover_to_surprised/frame_06.png",
+        "motion_transitions_30fps/hover_to_surprised/frame_07.png",
+        "motion_transitions_30fps/hover_to_surprised/frame_08.png",
+        "motion_transitions_30fps/hover_to_surprised/frame_09.png",
+        "motion_transitions_30fps/hover_to_surprised/frame_10.png",
+        "motion_transitions_30fps/hover_to_surprised/frame_11.png"
+      ]
+    },
+    {
+      "from": "hover",
+      "to": "sleepy",
+      "frames": [
+        "motion_transitions_30fps/hover_to_sleepy/frame_00.png",
+        "motion_transitions_30fps/hover_to_sleepy/frame_01.png",
+        "motion_transitions_30fps/hover_to_sleepy/frame_02.png",
+        "motion_transitions_30fps/hover_to_sleepy/frame_03.png",
+        "motion_transitions_30fps/hover_to_sleepy/frame_04.png",
+        "motion_transitions_30fps/hover_to_sleepy/frame_05.png",
+        "motion_transitions_30fps/hover_to_sleepy/frame_06.png",
+        "motion_transitions_30fps/hover_to_sleepy/frame_07.png",
+        "motion_transitions_30fps/hover_to_sleepy/frame_08.png",
+        "motion_transitions_30fps/hover_to_sleepy/frame_09.png",
+        "motion_transitions_30fps/hover_to_sleepy/frame_10.png",
+        "motion_transitions_30fps/hover_to_sleepy/frame_11.png"
+      ]
+    },
+    {
+      "from": "hover",
+      "to": "happy",
+      "frames": [
+        "motion_transitions_30fps/hover_to_happy/frame_00.png",
+        "motion_transitions_30fps/hover_to_happy/frame_01.png",
+        "motion_transitions_30fps/hover_to_happy/frame_02.png",
+        "motion_transitions_30fps/hover_to_happy/frame_03.png",
+        "motion_transitions_30fps/hover_to_happy/frame_04.png",
+        "motion_transitions_30fps/hover_to_happy/frame_05.png",
+        "motion_transitions_30fps/hover_to_happy/frame_06.png",
+        "motion_transitions_30fps/hover_to_happy/frame_07.png",
+        "motion_transitions_30fps/hover_to_happy/frame_08.png",
+        "motion_transitions_30fps/hover_to_happy/frame_09.png",
+        "motion_transitions_30fps/hover_to_happy/frame_10.png",
+        "motion_transitions_30fps/hover_to_happy/frame_11.png"
+      ]
+    },
+    {
+      "from": "wave",
+      "to": "idle",
+      "frames": [
+        "motion_transitions_30fps/wave_to_idle/frame_00.png",
+        "motion_transitions_30fps/wave_to_idle/frame_01.png",
+        "motion_transitions_30fps/wave_to_idle/frame_02.png",
+        "motion_transitions_30fps/wave_to_idle/frame_03.png",
+        "motion_transitions_30fps/wave_to_idle/frame_04.png",
+        "motion_transitions_30fps/wave_to_idle/frame_05.png",
+        "motion_transitions_30fps/wave_to_idle/frame_06.png",
+        "motion_transitions_30fps/wave_to_idle/frame_07.png",
+        "motion_transitions_30fps/wave_to_idle/frame_08.png",
+        "motion_transitions_30fps/wave_to_idle/frame_09.png",
+        "motion_transitions_30fps/wave_to_idle/frame_10.png",
+        "motion_transitions_30fps/wave_to_idle/frame_11.png"
+      ]
+    },
+    {
+      "from": "wave",
+      "to": "walk",
+      "frames": [
+        "motion_transitions_30fps/wave_to_walk/frame_00.png",
+        "motion_transitions_30fps/wave_to_walk/frame_01.png",
+        "motion_transitions_30fps/wave_to_walk/frame_02.png",
+        "motion_transitions_30fps/wave_to_walk/frame_03.png",
+        "motion_transitions_30fps/wave_to_walk/frame_04.png",
+        "motion_transitions_30fps/wave_to_walk/frame_05.png",
+        "motion_transitions_30fps/wave_to_walk/frame_06.png",
+        "motion_transitions_30fps/wave_to_walk/frame_07.png",
+        "motion_transitions_30fps/wave_to_walk/frame_08.png",
+        "motion_transitions_30fps/wave_to_walk/frame_09.png",
+        "motion_transitions_30fps/wave_to_walk/frame_10.png",
+        "motion_transitions_30fps/wave_to_walk/frame_11.png"
+      ]
+    },
+    {
+      "from": "wave",
+      "to": "hover",
+      "frames": [
+        "motion_transitions_30fps/wave_to_hover/frame_00.png",
+        "motion_transitions_30fps/wave_to_hover/frame_01.png",
+        "motion_transitions_30fps/wave_to_hover/frame_02.png",
+        "motion_transitions_30fps/wave_to_hover/frame_03.png",
+        "motion_transitions_30fps/wave_to_hover/frame_04.png",
+        "motion_transitions_30fps/wave_to_hover/frame_05.png",
+        "motion_transitions_30fps/wave_to_hover/frame_06.png",
+        "motion_transitions_30fps/wave_to_hover/frame_07.png",
+        "motion_transitions_30fps/wave_to_hover/frame_08.png",
+        "motion_transitions_30fps/wave_to_hover/frame_09.png",
+        "motion_transitions_30fps/wave_to_hover/frame_10.png",
+        "motion_transitions_30fps/wave_to_hover/frame_11.png"
+      ]
+    },
+    {
+      "from": "wave",
+      "to": "annoyed",
+      "frames": [
+        "motion_transitions_30fps/wave_to_annoyed/frame_00.png",
+        "motion_transitions_30fps/wave_to_annoyed/frame_01.png",
+        "motion_transitions_30fps/wave_to_annoyed/frame_02.png",
+        "motion_transitions_30fps/wave_to_annoyed/frame_03.png",
+        "motion_transitions_30fps/wave_to_annoyed/frame_04.png",
+        "motion_transitions_30fps/wave_to_annoyed/frame_05.png",
+        "motion_transitions_30fps/wave_to_annoyed/frame_06.png",
+        "motion_transitions_30fps/wave_to_annoyed/frame_07.png",
+        "motion_transitions_30fps/wave_to_annoyed/frame_08.png",
+        "motion_transitions_30fps/wave_to_annoyed/frame_09.png",
+        "motion_transitions_30fps/wave_to_annoyed/frame_10.png",
+        "motion_transitions_30fps/wave_to_annoyed/frame_11.png"
+      ]
+    },
+    {
+      "from": "wave",
+      "to": "surprised",
+      "frames": [
+        "motion_transitions_30fps/wave_to_surprised/frame_00.png",
+        "motion_transitions_30fps/wave_to_surprised/frame_01.png",
+        "motion_transitions_30fps/wave_to_surprised/frame_02.png",
+        "motion_transitions_30fps/wave_to_surprised/frame_03.png",
+        "motion_transitions_30fps/wave_to_surprised/frame_04.png",
+        "motion_transitions_30fps/wave_to_surprised/frame_05.png",
+        "motion_transitions_30fps/wave_to_surprised/frame_06.png",
+        "motion_transitions_30fps/wave_to_surprised/frame_07.png",
+        "motion_transitions_30fps/wave_to_surprised/frame_08.png",
+        "motion_transitions_30fps/wave_to_surprised/frame_09.png",
+        "motion_transitions_30fps/wave_to_surprised/frame_10.png",
+        "motion_transitions_30fps/wave_to_surprised/frame_11.png"
+      ]
+    },
+    {
+      "from": "wave",
+      "to": "sleepy",
+      "frames": [
+        "motion_transitions_30fps/wave_to_sleepy/frame_00.png",
+        "motion_transitions_30fps/wave_to_sleepy/frame_01.png",
+        "motion_transitions_30fps/wave_to_sleepy/frame_02.png",
+        "motion_transitions_30fps/wave_to_sleepy/frame_03.png",
+        "motion_transitions_30fps/wave_to_sleepy/frame_04.png",
+        "motion_transitions_30fps/wave_to_sleepy/frame_05.png",
+        "motion_transitions_30fps/wave_to_sleepy/frame_06.png",
+        "motion_transitions_30fps/wave_to_sleepy/frame_07.png",
+        "motion_transitions_30fps/wave_to_sleepy/frame_08.png",
+        "motion_transitions_30fps/wave_to_sleepy/frame_09.png",
+        "motion_transitions_30fps/wave_to_sleepy/frame_10.png",
+        "motion_transitions_30fps/wave_to_sleepy/frame_11.png"
+      ]
+    },
+    {
+      "from": "wave",
+      "to": "happy",
+      "frames": [
+        "motion_transitions_30fps/wave_to_happy/frame_00.png",
+        "motion_transitions_30fps/wave_to_happy/frame_01.png",
+        "motion_transitions_30fps/wave_to_happy/frame_02.png",
+        "motion_transitions_30fps/wave_to_happy/frame_03.png",
+        "motion_transitions_30fps/wave_to_happy/frame_04.png",
+        "motion_transitions_30fps/wave_to_happy/frame_05.png",
+        "motion_transitions_30fps/wave_to_happy/frame_06.png",
+        "motion_transitions_30fps/wave_to_happy/frame_07.png",
+        "motion_transitions_30fps/wave_to_happy/frame_08.png",
+        "motion_transitions_30fps/wave_to_happy/frame_09.png",
+        "motion_transitions_30fps/wave_to_happy/frame_10.png",
+        "motion_transitions_30fps/wave_to_happy/frame_11.png"
+      ]
+    },
+    {
+      "from": "annoyed",
+      "to": "idle",
+      "frames": [
+        "motion_transitions_30fps/annoyed_to_idle/frame_00.png",
+        "motion_transitions_30fps/annoyed_to_idle/frame_01.png",
+        "motion_transitions_30fps/annoyed_to_idle/frame_02.png",
+        "motion_transitions_30fps/annoyed_to_idle/frame_03.png",
+        "motion_transitions_30fps/annoyed_to_idle/frame_04.png",
+        "motion_transitions_30fps/annoyed_to_idle/frame_05.png",
+        "motion_transitions_30fps/annoyed_to_idle/frame_06.png",
+        "motion_transitions_30fps/annoyed_to_idle/frame_07.png",
+        "motion_transitions_30fps/annoyed_to_idle/frame_08.png",
+        "motion_transitions_30fps/annoyed_to_idle/frame_09.png",
+        "motion_transitions_30fps/annoyed_to_idle/frame_10.png",
+        "motion_transitions_30fps/annoyed_to_idle/frame_11.png"
+      ]
+    },
+    {
+      "from": "annoyed",
+      "to": "walk",
+      "frames": [
+        "motion_transitions_30fps/annoyed_to_walk/frame_00.png",
+        "motion_transitions_30fps/annoyed_to_walk/frame_01.png",
+        "motion_transitions_30fps/annoyed_to_walk/frame_02.png",
+        "motion_transitions_30fps/annoyed_to_walk/frame_03.png",
+        "motion_transitions_30fps/annoyed_to_walk/frame_04.png",
+        "motion_transitions_30fps/annoyed_to_walk/frame_05.png",
+        "motion_transitions_30fps/annoyed_to_walk/frame_06.png",
+        "motion_transitions_30fps/annoyed_to_walk/frame_07.png",
+        "motion_transitions_30fps/annoyed_to_walk/frame_08.png",
+        "motion_transitions_30fps/annoyed_to_walk/frame_09.png",
+        "motion_transitions_30fps/annoyed_to_walk/frame_10.png",
+        "motion_transitions_30fps/annoyed_to_walk/frame_11.png"
+      ]
+    },
+    {
+      "from": "annoyed",
+      "to": "hover",
+      "frames": [
+        "motion_transitions_30fps/annoyed_to_hover/frame_00.png",
+        "motion_transitions_30fps/annoyed_to_hover/frame_01.png",
+        "motion_transitions_30fps/annoyed_to_hover/frame_02.png",
+        "motion_transitions_30fps/annoyed_to_hover/frame_03.png",
+        "motion_transitions_30fps/annoyed_to_hover/frame_04.png",
+        "motion_transitions_30fps/annoyed_to_hover/frame_05.png",
+        "motion_transitions_30fps/annoyed_to_hover/frame_06.png",
+        "motion_transitions_30fps/annoyed_to_hover/frame_07.png",
+        "motion_transitions_30fps/annoyed_to_hover/frame_08.png",
+        "motion_transitions_30fps/annoyed_to_hover/frame_09.png",
+        "motion_transitions_30fps/annoyed_to_hover/frame_10.png",
+        "motion_transitions_30fps/annoyed_to_hover/frame_11.png"
+      ]
+    },
+    {
+      "from": "annoyed",
+      "to": "wave",
+      "frames": [
+        "motion_transitions_30fps/annoyed_to_wave/frame_00.png",
+        "motion_transitions_30fps/annoyed_to_wave/frame_01.png",
+        "motion_transitions_30fps/annoyed_to_wave/frame_02.png",
+        "motion_transitions_30fps/annoyed_to_wave/frame_03.png",
+        "motion_transitions_30fps/annoyed_to_wave/frame_04.png",
+        "motion_transitions_30fps/annoyed_to_wave/frame_05.png",
+        "motion_transitions_30fps/annoyed_to_wave/frame_06.png",
+        "motion_transitions_30fps/annoyed_to_wave/frame_07.png",
+        "motion_transitions_30fps/annoyed_to_wave/frame_08.png",
+        "motion_transitions_30fps/annoyed_to_wave/frame_09.png",
+        "motion_transitions_30fps/annoyed_to_wave/frame_10.png",
+        "motion_transitions_30fps/annoyed_to_wave/frame_11.png"
+      ]
+    },
+    {
+      "from": "annoyed",
+      "to": "surprised",
+      "frames": [
+        "motion_transitions_30fps/annoyed_to_surprised/frame_00.png",
+        "motion_transitions_30fps/annoyed_to_surprised/frame_01.png",
+        "motion_transitions_30fps/annoyed_to_surprised/frame_02.png",
+        "motion_transitions_30fps/annoyed_to_surprised/frame_03.png",
+        "motion_transitions_30fps/annoyed_to_surprised/frame_04.png",
+        "motion_transitions_30fps/annoyed_to_surprised/frame_05.png",
+        "motion_transitions_30fps/annoyed_to_surprised/frame_06.png",
+        "motion_transitions_30fps/annoyed_to_surprised/frame_07.png",
+        "motion_transitions_30fps/annoyed_to_surprised/frame_08.png",
+        "motion_transitions_30fps/annoyed_to_surprised/frame_09.png",
+        "motion_transitions_30fps/annoyed_to_surprised/frame_10.png",
+        "motion_transitions_30fps/annoyed_to_surprised/frame_11.png"
+      ]
+    },
+    {
+      "from": "annoyed",
+      "to": "sleepy",
+      "frames": [
+        "motion_transitions_30fps/annoyed_to_sleepy/frame_00.png",
+        "motion_transitions_30fps/annoyed_to_sleepy/frame_01.png",
+        "motion_transitions_30fps/annoyed_to_sleepy/frame_02.png",
+        "motion_transitions_30fps/annoyed_to_sleepy/frame_03.png",
+        "motion_transitions_30fps/annoyed_to_sleepy/frame_04.png",
+        "motion_transitions_30fps/annoyed_to_sleepy/frame_05.png",
+        "motion_transitions_30fps/annoyed_to_sleepy/frame_06.png",
+        "motion_transitions_30fps/annoyed_to_sleepy/frame_07.png",
+        "motion_transitions_30fps/annoyed_to_sleepy/frame_08.png",
+        "motion_transitions_30fps/annoyed_to_sleepy/frame_09.png",
+        "motion_transitions_30fps/annoyed_to_sleepy/frame_10.png",
+        "motion_transitions_30fps/annoyed_to_sleepy/frame_11.png"
+      ]
+    },
+    {
+      "from": "annoyed",
+      "to": "happy",
+      "frames": [
+        "motion_transitions_30fps/annoyed_to_happy/frame_00.png",
+        "motion_transitions_30fps/annoyed_to_happy/frame_01.png",
+        "motion_transitions_30fps/annoyed_to_happy/frame_02.png",
+        "motion_transitions_30fps/annoyed_to_happy/frame_03.png",
+        "motion_transitions_30fps/annoyed_to_happy/frame_04.png",
+        "motion_transitions_30fps/annoyed_to_happy/frame_05.png",
+        "motion_transitions_30fps/annoyed_to_happy/frame_06.png",
+        "motion_transitions_30fps/annoyed_to_happy/frame_07.png",
+        "motion_transitions_30fps/annoyed_to_happy/frame_08.png",
+        "motion_transitions_30fps/annoyed_to_happy/frame_09.png",
+        "motion_transitions_30fps/annoyed_to_happy/frame_10.png",
+        "motion_transitions_30fps/annoyed_to_happy/frame_11.png"
+      ]
+    },
+    {
+      "from": "surprised",
+      "to": "idle",
+      "frames": [
+        "motion_transitions_30fps/surprised_to_idle/frame_00.png",
+        "motion_transitions_30fps/surprised_to_idle/frame_01.png",
+        "motion_transitions_30fps/surprised_to_idle/frame_02.png",
+        "motion_transitions_30fps/surprised_to_idle/frame_03.png",
+        "motion_transitions_30fps/surprised_to_idle/frame_04.png",
+        "motion_transitions_30fps/surprised_to_idle/frame_05.png",
+        "motion_transitions_30fps/surprised_to_idle/frame_06.png",
+        "motion_transitions_30fps/surprised_to_idle/frame_07.png",
+        "motion_transitions_30fps/surprised_to_idle/frame_08.png",
+        "motion_transitions_30fps/surprised_to_idle/frame_09.png",
+        "motion_transitions_30fps/surprised_to_idle/frame_10.png",
+        "motion_transitions_30fps/surprised_to_idle/frame_11.png"
+      ]
+    },
+    {
+      "from": "surprised",
+      "to": "walk",
+      "frames": [
+        "motion_transitions_30fps/surprised_to_walk/frame_00.png",
+        "motion_transitions_30fps/surprised_to_walk/frame_01.png",
+        "motion_transitions_30fps/surprised_to_walk/frame_02.png",
+        "motion_transitions_30fps/surprised_to_walk/frame_03.png",
+        "motion_transitions_30fps/surprised_to_walk/frame_04.png",
+        "motion_transitions_30fps/surprised_to_walk/frame_05.png",
+        "motion_transitions_30fps/surprised_to_walk/frame_06.png",
+        "motion_transitions_30fps/surprised_to_walk/frame_07.png",
+        "motion_transitions_30fps/surprised_to_walk/frame_08.png",
+        "motion_transitions_30fps/surprised_to_walk/frame_09.png",
+        "motion_transitions_30fps/surprised_to_walk/frame_10.png",
+        "motion_transitions_30fps/surprised_to_walk/frame_11.png"
+      ]
+    },
+    {
+      "from": "surprised",
+      "to": "hover",
+      "frames": [
+        "motion_transitions_30fps/surprised_to_hover/frame_00.png",
+        "motion_transitions_30fps/surprised_to_hover/frame_01.png",
+        "motion_transitions_30fps/surprised_to_hover/frame_02.png",
+        "motion_transitions_30fps/surprised_to_hover/frame_03.png",
+        "motion_transitions_30fps/surprised_to_hover/frame_04.png",
+        "motion_transitions_30fps/surprised_to_hover/frame_05.png",
+        "motion_transitions_30fps/surprised_to_hover/frame_06.png",
+        "motion_transitions_30fps/surprised_to_hover/frame_07.png",
+        "motion_transitions_30fps/surprised_to_hover/frame_08.png",
+        "motion_transitions_30fps/surprised_to_hover/frame_09.png",
+        "motion_transitions_30fps/surprised_to_hover/frame_10.png",
+        "motion_transitions_30fps/surprised_to_hover/frame_11.png"
+      ]
+    },
+    {
+      "from": "surprised",
+      "to": "wave",
+      "frames": [
+        "motion_transitions_30fps/surprised_to_wave/frame_00.png",
+        "motion_transitions_30fps/surprised_to_wave/frame_01.png",
+        "motion_transitions_30fps/surprised_to_wave/frame_02.png",
+        "motion_transitions_30fps/surprised_to_wave/frame_03.png",
+        "motion_transitions_30fps/surprised_to_wave/frame_04.png",
+        "motion_transitions_30fps/surprised_to_wave/frame_05.png",
+        "motion_transitions_30fps/surprised_to_wave/frame_06.png",
+        "motion_transitions_30fps/surprised_to_wave/frame_07.png",
+        "motion_transitions_30fps/surprised_to_wave/frame_08.png",
+        "motion_transitions_30fps/surprised_to_wave/frame_09.png",
+        "motion_transitions_30fps/surprised_to_wave/frame_10.png",
+        "motion_transitions_30fps/surprised_to_wave/frame_11.png"
+      ]
+    },
+    {
+      "from": "surprised",
+      "to": "annoyed",
+      "frames": [
+        "motion_transitions_30fps/surprised_to_annoyed/frame_00.png",
+        "motion_transitions_30fps/surprised_to_annoyed/frame_01.png",
+        "motion_transitions_30fps/surprised_to_annoyed/frame_02.png",
+        "motion_transitions_30fps/surprised_to_annoyed/frame_03.png",
+        "motion_transitions_30fps/surprised_to_annoyed/frame_04.png",
+        "motion_transitions_30fps/surprised_to_annoyed/frame_05.png",
+        "motion_transitions_30fps/surprised_to_annoyed/frame_06.png",
+        "motion_transitions_30fps/surprised_to_annoyed/frame_07.png",
+        "motion_transitions_30fps/surprised_to_annoyed/frame_08.png",
+        "motion_transitions_30fps/surprised_to_annoyed/frame_09.png",
+        "motion_transitions_30fps/surprised_to_annoyed/frame_10.png",
+        "motion_transitions_30fps/surprised_to_annoyed/frame_11.png"
+      ]
+    },
+    {
+      "from": "surprised",
+      "to": "sleepy",
+      "frames": [
+        "motion_transitions_30fps/surprised_to_sleepy/frame_00.png",
+        "motion_transitions_30fps/surprised_to_sleepy/frame_01.png",
+        "motion_transitions_30fps/surprised_to_sleepy/frame_02.png",
+        "motion_transitions_30fps/surprised_to_sleepy/frame_03.png",
+        "motion_transitions_30fps/surprised_to_sleepy/frame_04.png",
+        "motion_transitions_30fps/surprised_to_sleepy/frame_05.png",
+        "motion_transitions_30fps/surprised_to_sleepy/frame_06.png",
+        "motion_transitions_30fps/surprised_to_sleepy/frame_07.png",
+        "motion_transitions_30fps/surprised_to_sleepy/frame_08.png",
+        "motion_transitions_30fps/surprised_to_sleepy/frame_09.png",
+        "motion_transitions_30fps/surprised_to_sleepy/frame_10.png",
+        "motion_transitions_30fps/surprised_to_sleepy/frame_11.png"
+      ]
+    },
+    {
+      "from": "surprised",
+      "to": "happy",
+      "frames": [
+        "motion_transitions_30fps/surprised_to_happy/frame_00.png",
+        "motion_transitions_30fps/surprised_to_happy/frame_01.png",
+        "motion_transitions_30fps/surprised_to_happy/frame_02.png",
+        "motion_transitions_30fps/surprised_to_happy/frame_03.png",
+        "motion_transitions_30fps/surprised_to_happy/frame_04.png",
+        "motion_transitions_30fps/surprised_to_happy/frame_05.png",
+        "motion_transitions_30fps/surprised_to_happy/frame_06.png",
+        "motion_transitions_30fps/surprised_to_happy/frame_07.png",
+        "motion_transitions_30fps/surprised_to_happy/frame_08.png",
+        "motion_transitions_30fps/surprised_to_happy/frame_09.png",
+        "motion_transitions_30fps/surprised_to_happy/frame_10.png",
+        "motion_transitions_30fps/surprised_to_happy/frame_11.png"
+      ]
+    },
+    {
+      "from": "sleepy",
+      "to": "idle",
+      "frames": [
+        "motion_transitions_30fps/sleepy_to_idle/frame_00.png",
+        "motion_transitions_30fps/sleepy_to_idle/frame_01.png",
+        "motion_transitions_30fps/sleepy_to_idle/frame_02.png",
+        "motion_transitions_30fps/sleepy_to_idle/frame_03.png",
+        "motion_transitions_30fps/sleepy_to_idle/frame_04.png",
+        "motion_transitions_30fps/sleepy_to_idle/frame_05.png",
+        "motion_transitions_30fps/sleepy_to_idle/frame_06.png",
+        "motion_transitions_30fps/sleepy_to_idle/frame_07.png",
+        "motion_transitions_30fps/sleepy_to_idle/frame_08.png",
+        "motion_transitions_30fps/sleepy_to_idle/frame_09.png",
+        "motion_transitions_30fps/sleepy_to_idle/frame_10.png",
+        "motion_transitions_30fps/sleepy_to_idle/frame_11.png"
+      ]
+    },
+    {
+      "from": "sleepy",
+      "to": "walk",
+      "frames": [
+        "motion_transitions_30fps/sleepy_to_walk/frame_00.png",
+        "motion_transitions_30fps/sleepy_to_walk/frame_01.png",
+        "motion_transitions_30fps/sleepy_to_walk/frame_02.png",
+        "motion_transitions_30fps/sleepy_to_walk/frame_03.png",
+        "motion_transitions_30fps/sleepy_to_walk/frame_04.png",
+        "motion_transitions_30fps/sleepy_to_walk/frame_05.png",
+        "motion_transitions_30fps/sleepy_to_walk/frame_06.png",
+        "motion_transitions_30fps/sleepy_to_walk/frame_07.png",
+        "motion_transitions_30fps/sleepy_to_walk/frame_08.png",
+        "motion_transitions_30fps/sleepy_to_walk/frame_09.png",
+        "motion_transitions_30fps/sleepy_to_walk/frame_10.png",
+        "motion_transitions_30fps/sleepy_to_walk/frame_11.png"
+      ]
+    },
+    {
+      "from": "sleepy",
+      "to": "hover",
+      "frames": [
+        "motion_transitions_30fps/sleepy_to_hover/frame_00.png",
+        "motion_transitions_30fps/sleepy_to_hover/frame_01.png",
+        "motion_transitions_30fps/sleepy_to_hover/frame_02.png",
+        "motion_transitions_30fps/sleepy_to_hover/frame_03.png",
+        "motion_transitions_30fps/sleepy_to_hover/frame_04.png",
+        "motion_transitions_30fps/sleepy_to_hover/frame_05.png",
+        "motion_transitions_30fps/sleepy_to_hover/frame_06.png",
+        "motion_transitions_30fps/sleepy_to_hover/frame_07.png",
+        "motion_transitions_30fps/sleepy_to_hover/frame_08.png",
+        "motion_transitions_30fps/sleepy_to_hover/frame_09.png",
+        "motion_transitions_30fps/sleepy_to_hover/frame_10.png",
+        "motion_transitions_30fps/sleepy_to_hover/frame_11.png"
+      ]
+    },
+    {
+      "from": "sleepy",
+      "to": "wave",
+      "frames": [
+        "motion_transitions_30fps/sleepy_to_wave/frame_00.png",
+        "motion_transitions_30fps/sleepy_to_wave/frame_01.png",
+        "motion_transitions_30fps/sleepy_to_wave/frame_02.png",
+        "motion_transitions_30fps/sleepy_to_wave/frame_03.png",
+        "motion_transitions_30fps/sleepy_to_wave/frame_04.png",
+        "motion_transitions_30fps/sleepy_to_wave/frame_05.png",
+        "motion_transitions_30fps/sleepy_to_wave/frame_06.png",
+        "motion_transitions_30fps/sleepy_to_wave/frame_07.png",
+        "motion_transitions_30fps/sleepy_to_wave/frame_08.png",
+        "motion_transitions_30fps/sleepy_to_wave/frame_09.png",
+        "motion_transitions_30fps/sleepy_to_wave/frame_10.png",
+        "motion_transitions_30fps/sleepy_to_wave/frame_11.png"
+      ]
+    },
+    {
+      "from": "sleepy",
+      "to": "annoyed",
+      "frames": [
+        "motion_transitions_30fps/sleepy_to_annoyed/frame_00.png",
+        "motion_transitions_30fps/sleepy_to_annoyed/frame_01.png",
+        "motion_transitions_30fps/sleepy_to_annoyed/frame_02.png",
+        "motion_transitions_30fps/sleepy_to_annoyed/frame_03.png",
+        "motion_transitions_30fps/sleepy_to_annoyed/frame_04.png",
+        "motion_transitions_30fps/sleepy_to_annoyed/frame_05.png",
+        "motion_transitions_30fps/sleepy_to_annoyed/frame_06.png",
+        "motion_transitions_30fps/sleepy_to_annoyed/frame_07.png",
+        "motion_transitions_30fps/sleepy_to_annoyed/frame_08.png",
+        "motion_transitions_30fps/sleepy_to_annoyed/frame_09.png",
+        "motion_transitions_30fps/sleepy_to_annoyed/frame_10.png",
+        "motion_transitions_30fps/sleepy_to_annoyed/frame_11.png"
+      ]
+    },
+    {
+      "from": "sleepy",
+      "to": "surprised",
+      "frames": [
+        "motion_transitions_30fps/sleepy_to_surprised/frame_00.png",
+        "motion_transitions_30fps/sleepy_to_surprised/frame_01.png",
+        "motion_transitions_30fps/sleepy_to_surprised/frame_02.png",
+        "motion_transitions_30fps/sleepy_to_surprised/frame_03.png",
+        "motion_transitions_30fps/sleepy_to_surprised/frame_04.png",
+        "motion_transitions_30fps/sleepy_to_surprised/frame_05.png",
+        "motion_transitions_30fps/sleepy_to_surprised/frame_06.png",
+        "motion_transitions_30fps/sleepy_to_surprised/frame_07.png",
+        "motion_transitions_30fps/sleepy_to_surprised/frame_08.png",
+        "motion_transitions_30fps/sleepy_to_surprised/frame_09.png",
+        "motion_transitions_30fps/sleepy_to_surprised/frame_10.png",
+        "motion_transitions_30fps/sleepy_to_surprised/frame_11.png"
+      ]
+    },
+    {
+      "from": "sleepy",
+      "to": "happy",
+      "frames": [
+        "motion_transitions_30fps/sleepy_to_happy/frame_00.png",
+        "motion_transitions_30fps/sleepy_to_happy/frame_01.png",
+        "motion_transitions_30fps/sleepy_to_happy/frame_02.png",
+        "motion_transitions_30fps/sleepy_to_happy/frame_03.png",
+        "motion_transitions_30fps/sleepy_to_happy/frame_04.png",
+        "motion_transitions_30fps/sleepy_to_happy/frame_05.png",
+        "motion_transitions_30fps/sleepy_to_happy/frame_06.png",
+        "motion_transitions_30fps/sleepy_to_happy/frame_07.png",
+        "motion_transitions_30fps/sleepy_to_happy/frame_08.png",
+        "motion_transitions_30fps/sleepy_to_happy/frame_09.png",
+        "motion_transitions_30fps/sleepy_to_happy/frame_10.png",
+        "motion_transitions_30fps/sleepy_to_happy/frame_11.png"
+      ]
+    },
+    {
+      "from": "happy",
+      "to": "idle",
+      "frames": [
+        "motion_transitions_30fps/happy_to_idle/frame_00.png",
+        "motion_transitions_30fps/happy_to_idle/frame_01.png",
+        "motion_transitions_30fps/happy_to_idle/frame_02.png",
+        "motion_transitions_30fps/happy_to_idle/frame_03.png",
+        "motion_transitions_30fps/happy_to_idle/frame_04.png",
+        "motion_transitions_30fps/happy_to_idle/frame_05.png",
+        "motion_transitions_30fps/happy_to_idle/frame_06.png",
+        "motion_transitions_30fps/happy_to_idle/frame_07.png",
+        "motion_transitions_30fps/happy_to_idle/frame_08.png",
+        "motion_transitions_30fps/happy_to_idle/frame_09.png",
+        "motion_transitions_30fps/happy_to_idle/frame_10.png",
+        "motion_transitions_30fps/happy_to_idle/frame_11.png"
+      ]
+    },
+    {
+      "from": "happy",
+      "to": "walk",
+      "frames": [
+        "motion_transitions_30fps/happy_to_walk/frame_00.png",
+        "motion_transitions_30fps/happy_to_walk/frame_01.png",
+        "motion_transitions_30fps/happy_to_walk/frame_02.png",
+        "motion_transitions_30fps/happy_to_walk/frame_03.png",
+        "motion_transitions_30fps/happy_to_walk/frame_04.png",
+        "motion_transitions_30fps/happy_to_walk/frame_05.png",
+        "motion_transitions_30fps/happy_to_walk/frame_06.png",
+        "motion_transitions_30fps/happy_to_walk/frame_07.png",
+        "motion_transitions_30fps/happy_to_walk/frame_08.png",
+        "motion_transitions_30fps/happy_to_walk/frame_09.png",
+        "motion_transitions_30fps/happy_to_walk/frame_10.png",
+        "motion_transitions_30fps/happy_to_walk/frame_11.png"
+      ]
+    },
+    {
+      "from": "happy",
+      "to": "hover",
+      "frames": [
+        "motion_transitions_30fps/happy_to_hover/frame_00.png",
+        "motion_transitions_30fps/happy_to_hover/frame_01.png",
+        "motion_transitions_30fps/happy_to_hover/frame_02.png",
+        "motion_transitions_30fps/happy_to_hover/frame_03.png",
+        "motion_transitions_30fps/happy_to_hover/frame_04.png",
+        "motion_transitions_30fps/happy_to_hover/frame_05.png",
+        "motion_transitions_30fps/happy_to_hover/frame_06.png",
+        "motion_transitions_30fps/happy_to_hover/frame_07.png",
+        "motion_transitions_30fps/happy_to_hover/frame_08.png",
+        "motion_transitions_30fps/happy_to_hover/frame_09.png",
+        "motion_transitions_30fps/happy_to_hover/frame_10.png",
+        "motion_transitions_30fps/happy_to_hover/frame_11.png"
+      ]
+    },
+    {
+      "from": "happy",
+      "to": "wave",
+      "frames": [
+        "motion_transitions_30fps/happy_to_wave/frame_00.png",
+        "motion_transitions_30fps/happy_to_wave/frame_01.png",
+        "motion_transitions_30fps/happy_to_wave/frame_02.png",
+        "motion_transitions_30fps/happy_to_wave/frame_03.png",
+        "motion_transitions_30fps/happy_to_wave/frame_04.png",
+        "motion_transitions_30fps/happy_to_wave/frame_05.png",
+        "motion_transitions_30fps/happy_to_wave/frame_06.png",
+        "motion_transitions_30fps/happy_to_wave/frame_07.png",
+        "motion_transitions_30fps/happy_to_wave/frame_08.png",
+        "motion_transitions_30fps/happy_to_wave/frame_09.png",
+        "motion_transitions_30fps/happy_to_wave/frame_10.png",
+        "motion_transitions_30fps/happy_to_wave/frame_11.png"
+      ]
+    },
+    {
+      "from": "happy",
+      "to": "annoyed",
+      "frames": [
+        "motion_transitions_30fps/happy_to_annoyed/frame_00.png",
+        "motion_transitions_30fps/happy_to_annoyed/frame_01.png",
+        "motion_transitions_30fps/happy_to_annoyed/frame_02.png",
+        "motion_transitions_30fps/happy_to_annoyed/frame_03.png",
+        "motion_transitions_30fps/happy_to_annoyed/frame_04.png",
+        "motion_transitions_30fps/happy_to_annoyed/frame_05.png",
+        "motion_transitions_30fps/happy_to_annoyed/frame_06.png",
+        "motion_transitions_30fps/happy_to_annoyed/frame_07.png",
+        "motion_transitions_30fps/happy_to_annoyed/frame_08.png",
+        "motion_transitions_30fps/happy_to_annoyed/frame_09.png",
+        "motion_transitions_30fps/happy_to_annoyed/frame_10.png",
+        "motion_transitions_30fps/happy_to_annoyed/frame_11.png"
+      ]
+    },
+    {
+      "from": "happy",
+      "to": "surprised",
+      "frames": [
+        "motion_transitions_30fps/happy_to_surprised/frame_00.png",
+        "motion_transitions_30fps/happy_to_surprised/frame_01.png",
+        "motion_transitions_30fps/happy_to_surprised/frame_02.png",
+        "motion_transitions_30fps/happy_to_surprised/frame_03.png",
+        "motion_transitions_30fps/happy_to_surprised/frame_04.png",
+        "motion_transitions_30fps/happy_to_surprised/frame_05.png",
+        "motion_transitions_30fps/happy_to_surprised/frame_06.png",
+        "motion_transitions_30fps/happy_to_surprised/frame_07.png",
+        "motion_transitions_30fps/happy_to_surprised/frame_08.png",
+        "motion_transitions_30fps/happy_to_surprised/frame_09.png",
+        "motion_transitions_30fps/happy_to_surprised/frame_10.png",
+        "motion_transitions_30fps/happy_to_surprised/frame_11.png"
+      ]
+    },
+    {
+      "from": "happy",
+      "to": "sleepy",
+      "frames": [
+        "motion_transitions_30fps/happy_to_sleepy/frame_00.png",
+        "motion_transitions_30fps/happy_to_sleepy/frame_01.png",
+        "motion_transitions_30fps/happy_to_sleepy/frame_02.png",
+        "motion_transitions_30fps/happy_to_sleepy/frame_03.png",
+        "motion_transitions_30fps/happy_to_sleepy/frame_04.png",
+        "motion_transitions_30fps/happy_to_sleepy/frame_05.png",
+        "motion_transitions_30fps/happy_to_sleepy/frame_06.png",
+        "motion_transitions_30fps/happy_to_sleepy/frame_07.png",
+        "motion_transitions_30fps/happy_to_sleepy/frame_08.png",
+        "motion_transitions_30fps/happy_to_sleepy/frame_09.png",
+        "motion_transitions_30fps/happy_to_sleepy/frame_10.png",
+        "motion_transitions_30fps/happy_to_sleepy/frame_11.png"
+      ]
+    }
+  ]
+}

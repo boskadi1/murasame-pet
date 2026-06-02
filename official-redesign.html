@@ -1,0 +1,611 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>丛雨桌宠 Official Re-design</title>
+  <style>
+    :root {
+      --ink: #2c2024;
+      --hair: #fff3a9;
+      --hair-soft: #dff4ce;
+      --skin: #fff1e2;
+      --eye: #a22555;
+      --robe: #302326;
+      --robe-line: #e66a76;
+      --sleeve: #fff9ed;
+      --ribbon: #e8508b;
+      --violet: #6c3a92;
+      --gold: #d6a33b;
+      --mist: #81c9c5;
+      --paper: #fffaf0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      overflow: hidden;
+      color: var(--ink);
+      font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+      background:
+        radial-gradient(circle at 16% 22%, rgba(255, 232, 151, 0.7), transparent 26%),
+        radial-gradient(circle at 80% 18%, rgba(129, 201, 197, 0.34), transparent 28%),
+        radial-gradient(circle at 76% 78%, rgba(232, 80, 139, 0.18), transparent 31%),
+        linear-gradient(135deg, #fffaf0 0%, #f6fff7 54%, #fff4fa 100%);
+      user-select: none;
+    }
+
+    .grain {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.24;
+      background-image:
+        linear-gradient(rgba(44, 32, 36, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(44, 32, 36, 0.028) 1px, transparent 1px);
+      background-size: 28px 28px;
+      mask-image: linear-gradient(to bottom, transparent, #000 18%, #000 82%, transparent);
+    }
+
+    .panel {
+      position: fixed;
+      left: 22px;
+      top: 22px;
+      width: min(360px, calc(100vw - 44px));
+      padding: 16px 18px;
+      border: 2px solid rgba(44, 32, 36, 0.16);
+      border-radius: 8px;
+      background: rgba(255, 250, 240, 0.78);
+      box-shadow: 8px 8px 0 rgba(44, 32, 36, 0.08);
+      backdrop-filter: blur(10px);
+    }
+
+    .panel h1 {
+      margin: 0 0 7px;
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: 0;
+    }
+
+    .panel p {
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.65;
+      color: rgba(44, 32, 36, 0.72);
+    }
+
+    .pet {
+      position: fixed;
+      left: calc(50vw - 190px);
+      top: calc(50vh - 260px);
+      width: 380px;
+      height: 520px;
+      cursor: grab;
+      touch-action: none;
+      transform-origin: 50% 83%;
+      filter: drop-shadow(0 26px 18px rgba(44, 32, 36, 0.2));
+      animation: breathe 3.4s ease-in-out infinite;
+    }
+
+    .pet.dragging {
+      cursor: grabbing;
+      animation-play-state: paused;
+    }
+
+    .halo {
+      position: absolute;
+      left: 48px;
+      top: 74px;
+      width: 284px;
+      height: 284px;
+      border: 2px solid rgba(129, 201, 197, 0.38);
+      border-radius: 50%;
+      background:
+        radial-gradient(circle, rgba(255, 255, 255, 0.42), transparent 58%),
+        conic-gradient(from 80deg, transparent, rgba(129, 201, 197, 0.28), transparent, rgba(232, 80, 139, 0.2), transparent);
+      animation: halo 8s linear infinite;
+    }
+
+    .bubble {
+      position: absolute;
+      left: 50%;
+      top: 8px;
+      z-index: 2;
+      width: max-content;
+      max-width: 270px;
+      padding: 10px 13px;
+      border: 2px solid var(--ink);
+      border-radius: 8px;
+      background: var(--paper);
+      box-shadow: 5px 5px 0 rgba(44, 32, 36, 0.16);
+      font-size: 14px;
+      line-height: 1.45;
+      opacity: 0;
+      pointer-events: none;
+      transform: translate(-50%, -70%);
+      transition: opacity 160ms ease, transform 160ms ease;
+    }
+
+    .bubble::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      bottom: -10px;
+      width: 16px;
+      height: 16px;
+      border-right: 2px solid var(--ink);
+      border-bottom: 2px solid var(--ink);
+      background: var(--paper);
+      transform: translateX(-50%) rotate(45deg);
+    }
+
+    .pet.talking .bubble {
+      opacity: 1;
+      transform: translate(-50%, -92%);
+    }
+
+    svg {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      overflow: visible;
+    }
+
+    .line {
+      fill: none;
+      stroke: var(--ink);
+      stroke-width: 4;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .thin {
+      stroke-width: 2.5;
+    }
+
+    .skin {
+      fill: var(--skin);
+      stroke: var(--ink);
+      stroke-width: 4;
+      stroke-linejoin: round;
+    }
+
+    .hair {
+      fill: var(--hair);
+      stroke: var(--ink);
+      stroke-width: 4;
+      stroke-linejoin: round;
+    }
+
+    .sleeve {
+      fill: var(--sleeve);
+      stroke: var(--ink);
+      stroke-width: 4;
+      stroke-linejoin: round;
+    }
+
+    .robe {
+      fill: var(--robe);
+      stroke: var(--ink);
+      stroke-width: 4;
+      stroke-linejoin: round;
+    }
+
+    .eye {
+      fill: var(--eye);
+      stroke: var(--ink);
+      stroke-width: 3;
+      transform-origin: center;
+      animation: blink 5.6s infinite;
+    }
+
+    .shine {
+      fill: #fff;
+      animation: blink-shine 5.6s infinite;
+    }
+
+    .mouth {
+      fill: #f59ba1;
+      stroke: var(--ink);
+      stroke-width: 3;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .blush {
+      stroke: #ff9caf;
+      stroke-width: 3;
+      stroke-linecap: round;
+      opacity: 0.78;
+    }
+
+    .ribbon {
+      fill: none;
+      stroke: var(--ribbon);
+      stroke-width: 7;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .violet {
+      fill: var(--violet);
+      stroke: var(--ink);
+      stroke-width: 3;
+      stroke-linejoin: round;
+    }
+
+    .bell {
+      fill: var(--gold);
+      stroke: var(--ink);
+      stroke-width: 3;
+    }
+
+    .bead {
+      fill: #9359b8;
+      stroke: var(--ink);
+      stroke-width: 2.5;
+    }
+
+    .left-tail {
+      transform-origin: 116px 164px;
+      animation: tail-left 3.8s ease-in-out infinite;
+    }
+
+    .right-tail {
+      transform-origin: 263px 164px;
+      animation: tail-right 3.6s ease-in-out infinite;
+    }
+
+    .ornament {
+      transform-origin: 262px 124px;
+      animation: ornament 2.6s ease-in-out infinite;
+    }
+
+    .sword {
+      transform-origin: 266px 350px;
+      animation: sword 4s ease-in-out infinite;
+    }
+
+    .wisp {
+      fill: none;
+      stroke: var(--mist);
+      stroke-width: 4;
+      stroke-linecap: round;
+      opacity: 0.65;
+      animation: wisp 3s ease-in-out infinite;
+    }
+
+    .pet.cheerful .mouth {
+      fill: none;
+    }
+
+    .pet.sleepy .eye {
+      transform: scaleY(0.16);
+    }
+
+    .pet.shrine .wisp {
+      stroke: var(--ribbon);
+    }
+
+    .controls {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      display: flex;
+      gap: 10px;
+      padding: 10px;
+      border: 2px solid rgba(44, 32, 36, 0.16);
+      border-radius: 8px;
+      background: rgba(255, 250, 240, 0.78);
+      box-shadow: 8px 8px 0 rgba(44, 32, 36, 0.08);
+      backdrop-filter: blur(10px);
+    }
+
+    button {
+      width: 43px;
+      height: 43px;
+      border: 2px solid var(--ink);
+      border-radius: 8px;
+      background: #fff;
+      color: var(--ink);
+      font-size: 20px;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 3px 3px 0 rgba(44, 32, 36, 0.14);
+    }
+
+    button:active {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0 rgba(44, 32, 36, 0.14);
+    }
+
+    .refs {
+      position: fixed;
+      left: 22px;
+      bottom: 22px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      max-width: min(430px, calc(100vw - 44px));
+      font-size: 12px;
+    }
+
+    .refs a {
+      color: rgba(44, 32, 36, 0.7);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(44, 32, 36, 0.3);
+    }
+
+    @keyframes breathe {
+      0%, 100% { translate: 0 0; }
+      50% { translate: 0 -12px; }
+    }
+
+    @keyframes halo {
+      to { rotate: 360deg; }
+    }
+
+    @keyframes tail-left {
+      0%, 100% { transform: rotate(-4deg); }
+      50% { transform: rotate(5deg); }
+    }
+
+    @keyframes tail-right {
+      0%, 100% { transform: rotate(4deg); }
+      50% { transform: rotate(-5deg); }
+    }
+
+    @keyframes ornament {
+      0%, 100% { transform: rotate(5deg); }
+      50% { transform: rotate(-7deg); }
+    }
+
+    @keyframes sword {
+      0%, 100% { transform: rotate(-2deg); }
+      50% { transform: rotate(4deg); }
+    }
+
+    @keyframes wisp {
+      0%, 100% { transform: translateY(0); opacity: 0.42; }
+      50% { transform: translateY(-14px); opacity: 0.78; }
+    }
+
+    @keyframes blink {
+      0%, 91%, 100% { transform: scaleY(1); }
+      94% { transform: scaleY(0.08); }
+    }
+
+    @keyframes blink-shine {
+      0%, 91%, 100% { opacity: 1; }
+      94% { opacity: 0; }
+    }
+
+    @media (max-width: 650px) {
+      .panel {
+        left: 14px;
+        top: 14px;
+      }
+
+      .pet {
+        width: 308px;
+        height: 422px;
+        left: calc(50vw - 154px);
+        top: calc(50vh - 175px);
+      }
+
+      .controls {
+        right: 14px;
+        bottom: 14px;
+      }
+
+      .refs {
+        left: 14px;
+        bottom: 76px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <section class="panel">
+    <h1>丛雨桌宠 · 官方参考重绘版</h1>
+    <p>更靠近官方设定：浅金带青绿阴影的长发、红紫眼、紫蝶发饰、金铃珠、黑白和服与神刀意象。</p>
+  </section>
+
+  <div class="pet" id="pet" role="img" aria-label="丛雨风格的动漫桌宠">
+    <div class="halo" aria-hidden="true"></div>
+    <div class="bubble" id="bubble">吾乃神刀叢雨丸的管理者。</div>
+    <svg viewBox="0 0 380 520" aria-hidden="true">
+      <path class="wisp" d="M75 320 C38 282 50 232 82 204" />
+      <path class="wisp" d="M310 308 C344 260 331 225 305 196" style="animation-delay: .6s" />
+      <path class="wisp" d="M188 468 C150 438 157 398 184 372" style="animation-delay: 1.1s" />
+
+      <g class="left-tail">
+        <path class="hair" d="M119 136 C49 141 21 234 48 384 C85 329 105 254 124 175 Z" />
+        <path fill="var(--hair-soft)" opacity=".78" d="M103 174 C71 208 61 281 65 342 C87 291 102 234 112 184 Z" />
+        <path class="ribbon" d="M100 139 C56 109 38 96 25 120 M101 142 C53 157 38 182 33 219" />
+      </g>
+
+      <g class="right-tail">
+        <path class="hair" d="M260 136 C331 142 359 235 329 386 C294 329 274 254 255 176 Z" />
+        <path fill="var(--hair-soft)" opacity=".78" d="M274 174 C307 210 318 283 312 345 C291 291 277 234 266 184 Z" />
+        <path class="ribbon" d="M279 140 C325 110 342 99 355 124 M279 143 C326 158 343 184 348 222" />
+      </g>
+
+      <path class="skin" d="M107 164 C107 100 145 65 190 65 C235 65 273 100 273 164 C273 218 241 252 210 264 C198 269 182 269 170 264 C139 252 107 218 107 164 Z" />
+      <path class="hair" d="M101 150 C111 80 154 48 196 52 C243 56 276 92 281 153 C238 128 172 119 101 150 Z" />
+      <path fill="var(--hair-soft)" opacity=".64" d="M124 152 C132 89 164 63 194 61 C173 94 163 169 176 246 C143 238 124 205 124 152 Z" />
+      <path fill="#fffad1" opacity=".9" d="M189 58 C232 62 258 94 264 138 C243 98 219 74 189 58 Z" />
+
+      <path class="hair" d="M126 103 C140 139 136 184 112 213 C146 199 160 142 151 92 Z" />
+      <path class="hair" d="M163 77 C179 126 175 184 151 226 C188 198 200 129 192 70 Z" />
+      <path class="hair" d="M203 76 C221 127 219 185 196 227 C233 200 247 133 235 83 Z" />
+      <path class="hair" d="M239 101 C257 135 258 180 241 214 C270 195 278 144 267 112 Z" />
+      <path class="line thin" d="M143 71 C129 97 122 128 122 161" />
+      <path class="line thin" d="M183 57 C174 98 171 138 174 179" />
+      <path class="line thin" d="M222 67 C223 105 218 146 206 184" />
+
+      <g class="ornament">
+        <path class="violet" d="M262 98 C241 75 219 91 231 120 C246 119 257 111 262 98 Z" />
+        <path class="violet" d="M264 98 C286 75 307 92 294 121 C279 119 269 111 264 98 Z" />
+        <path class="violet" d="M262 106 C241 122 248 145 264 133 Z" />
+        <path class="violet" d="M266 106 C286 122 279 145 263 133 Z" />
+        <circle fill="#f2d889" cx="242" cy="105" r="4" />
+        <circle fill="#f2d889" cx="284" cy="105" r="4" />
+        <path class="line thin" d="M264 129 C267 153 265 180 263 212" />
+        <circle class="bell" cx="264" cy="150" r="11" />
+        <circle class="bell" cx="264" cy="176" r="9" />
+        <circle class="bell" cx="264" cy="199" r="8" />
+        <circle class="bead" cx="252" cy="224" r="8" />
+        <circle class="bead" cx="275" cy="225" r="8" />
+      </g>
+
+      <path class="line thin" d="M131 177 C147 166 169 166 183 177" />
+      <path class="line thin" d="M197 177 C213 166 235 166 249 178" />
+      <ellipse class="eye" cx="158" cy="197" rx="22" ry="16" />
+      <ellipse class="eye" cx="222" cy="197" rx="22" ry="16" />
+      <circle class="shine" cx="150" cy="190" r="5" />
+      <circle class="shine" cx="214" cy="190" r="5" />
+      <path class="line thin" d="M188 202 C185 213 186 221 192 224" />
+      <path class="mouth" id="mouth" d="M184 236 C189 231 197 232 200 238 C196 244 188 243 184 236 Z" />
+      <g class="blush">
+        <path d="M119 219 L146 209" />
+        <path d="M130 232 L158 219" />
+        <path d="M235 209 L263 219" />
+        <path d="M223 220 L251 232" />
+      </g>
+
+      <path class="sleeve" d="M107 266 C65 292 52 358 88 408 C116 384 127 319 129 278 Z" />
+      <path class="sleeve" d="M273 266 C314 291 328 358 292 408 C264 384 253 319 251 278 Z" />
+      <path class="robe" d="M125 270 C151 250 229 250 255 270 C274 316 278 392 260 456 C218 482 161 482 119 456 C101 392 106 316 125 270 Z" />
+      <path fill="var(--sleeve)" stroke="var(--ink)" stroke-width="4" d="M130 272 C145 301 166 321 190 332 C161 342 132 327 104 295 Z" />
+      <path fill="var(--sleeve)" stroke="var(--ink)" stroke-width="4" d="M250 272 C235 301 214 321 190 332 C219 342 248 327 276 295 Z" />
+      <path fill="var(--robe-line)" stroke="var(--ink)" stroke-width="3" d="M183 306 L198 306 L203 456 L176 456 Z" />
+      <path class="line thin" d="M129 333 C161 359 219 359 252 333" />
+      <path class="line thin" d="M135 382 C166 399 215 399 245 382" />
+
+      <g class="sword">
+        <path fill="#766b72" stroke="var(--ink)" stroke-width="3" d="M272 318 L285 324 L228 455 L213 450 Z" />
+        <path fill="#e7d79b" stroke="var(--ink)" stroke-width="3" d="M264 315 L291 327 L287 339 L259 326 Z" />
+        <path fill="#533940" stroke="var(--ink)" stroke-width="3" d="M222 446 L244 456 L239 468 L216 459 Z" />
+      </g>
+
+      <ellipse cx="190" cy="486" rx="122" ry="20" fill="rgba(44,32,36,.13)" />
+    </svg>
+  </div>
+
+  <nav class="controls" aria-label="心情控制">
+    <button type="button" data-mood="cheerful" title="元气" aria-label="元气">♡</button>
+    <button type="button" data-mood="sleepy" title="怕鬼困困" aria-label="怕鬼困困">◎</button>
+    <button type="button" data-mood="shrine" title="神刀" aria-label="神刀">刀</button>
+  </nav>
+
+  <div class="refs" aria-label="官方参考来源">
+    <a href="https://www.yuzu-soft.com/products/senren/chara.html">YUZUSOFT 角色页</a>
+    <a href="https://www.broccoli.co.jp/figure/figure40-sr_murasame/">Broccoli 手办页</a>
+  </div>
+
+  <script>
+    const pet = document.querySelector("#pet");
+    const bubble = document.querySelector("#bubble");
+    const mouth = document.querySelector("#mouth");
+    const mouthShapes = {
+      default: "M184 236 C189 231 197 232 200 238 C196 244 188 243 184 236 Z",
+      cheerful: "M182 237 Q192 248 202 237",
+      sleepy: "M183 240 Q192 243 201 240",
+      shrine: "M183 238 Q192 233 201 238"
+    };
+    const lines = {
+      default: [
+        "吾乃神刀叢雨丸的管理者。",
+        "普通人本来看不见吾哦。",
+        "年长者的从容，就是这样。",
+        "夸、夸吾可没有用。"
+      ],
+      cheerful: [
+        "今天吾也精神十足！",
+        "哼哼，陪你一会儿吧。",
+        "这个姿势很有威严吧？"
+      ],
+      sleepy: [
+        "幽、幽灵什么的才不可怕。",
+        "吾只是稍微休息一下。",
+        "别突然从背后出声啦。"
+      ],
+      shrine: [
+        "叢雨丸，听吾号令。",
+        "此身虽小，职责可不轻。",
+        "退后一点，吾要摆出威严。"
+      ]
+    };
+
+    let mood = "default";
+    let bubbleTimer = 0;
+    let drag = null;
+
+    function say(text) {
+      const pool = lines[mood] || lines.default;
+      bubble.textContent = text || pool[Math.floor(Math.random() * pool.length)];
+      pet.classList.add("talking");
+      clearTimeout(bubbleTimer);
+      bubbleTimer = setTimeout(() => pet.classList.remove("talking"), 1900);
+    }
+
+    function setMood(nextMood) {
+      pet.classList.remove("cheerful", "sleepy", "shrine");
+      mood = nextMood;
+      pet.classList.add(nextMood);
+      mouth.setAttribute("d", mouthShapes[nextMood] || mouthShapes.default);
+      say();
+    }
+
+    pet.addEventListener("pointerdown", (event) => {
+      if (event.button !== 0) return;
+      const rect = pet.getBoundingClientRect();
+      drag = {
+        x: event.clientX - rect.left,
+        y: event.clientY - rect.top
+      };
+      pet.classList.add("dragging");
+      pet.setPointerCapture(event.pointerId);
+    });
+
+    pet.addEventListener("pointermove", (event) => {
+      if (!drag) return;
+      const maxX = window.innerWidth - pet.offsetWidth;
+      const maxY = window.innerHeight - pet.offsetHeight;
+      const x = Math.min(Math.max(event.clientX - drag.x, 0), maxX);
+      const y = Math.min(Math.max(event.clientY - drag.y, 0), maxY);
+      pet.style.left = `${x}px`;
+      pet.style.top = `${y}px`;
+    });
+
+    pet.addEventListener("pointerup", (event) => {
+      if (!drag) return;
+      drag = null;
+      pet.classList.remove("dragging");
+      pet.releasePointerCapture(event.pointerId);
+      say("嗯，这里视野不错。");
+    });
+
+    pet.addEventListener("click", () => say());
+
+    document.querySelectorAll("[data-mood]").forEach((button) => {
+      button.addEventListener("click", () => setMood(button.dataset.mood));
+    });
+
+    window.addEventListener("resize", () => {
+      const rect = pet.getBoundingClientRect();
+      pet.style.left = `${Math.max(0, Math.min(rect.left, window.innerWidth - pet.offsetWidth))}px`;
+      pet.style.top = `${Math.max(0, Math.min(rect.top, window.innerHeight - pet.offsetHeight))}px`;
+    });
+
+    setTimeout(() => say("吾名丛雨。今日也会守在这里。"), 500);
+  </script>
+</body>
+</html>

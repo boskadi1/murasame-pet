@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>丛雨桌宠动作版</title>
+  <style>
+    :root {
+      --ink: #32272b;
+      --panel: rgba(255, 255, 255, 0.72);
+      --panel-strong: rgba(255, 255, 255, 0.92);
+      --line: rgba(76, 49, 59, 0.16);
+      --accent: #9d4b7c;
+      --gold: #d8a93d;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      overflow: hidden;
+      color: var(--ink);
+      font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+      background:
+        radial-gradient(circle at 25% 22%, rgba(255, 228, 239, 0.72), transparent 31%),
+        radial-gradient(circle at 72% 24%, rgba(235, 232, 255, 0.68), transparent 28%),
+        linear-gradient(135deg, #fff8ef 0%, #f7fbf8 45%, #fff6fb 100%);
+    }
+
+    .stage {
+      position: fixed;
+      inset: 0;
+      overflow: hidden;
+    }
+
+    .pet {
+      position: absolute;
+      left: calc(50vw - 150px);
+      top: calc(50vh - 230px);
+      width: min(32vw, 320px);
+      min-width: 210px;
+      aspect-ratio: 410 / 514;
+      cursor: grab;
+      touch-action: none;
+      transform-origin: 50% 88%;
+      filter: drop-shadow(0 26px 16px rgba(45, 34, 39, 0.19));
+      animation: float 3.4s ease-in-out infinite;
+      user-select: none;
+    }
+
+    .pet.dragging {
+      cursor: grabbing;
+      animation-play-state: paused;
+    }
+
+    .pet.transitioning {
+      animation: none;
+      transform: translateY(0) rotate(0deg);
+    }
+
+    .pet img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      pointer-events: none;
+      transition: transform 120ms linear;
+    }
+
+    .bubble {
+      position: absolute;
+      left: 50%;
+      top: -18px;
+      max-width: 260px;
+      min-width: 138px;
+      padding: 10px 14px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel-strong);
+      box-shadow: 0 16px 36px rgba(70, 46, 56, 0.12);
+      font-size: 14px;
+      line-height: 1.45;
+      text-align: center;
+      opacity: 0;
+      transform: translate(-50%, -86%) scale(0.98);
+      transition: opacity 160ms ease, transform 160ms ease;
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .pet.talking .bubble {
+      opacity: 1;
+      transform: translate(-50%, -100%) scale(1);
+    }
+
+    .shadow {
+      position: absolute;
+      left: 18%;
+      right: 18%;
+      bottom: 8%;
+      height: 22px;
+      border-radius: 999px;
+      background: rgba(48, 37, 41, 0.15);
+      filter: blur(8px);
+      transform: scaleX(0.92);
+      z-index: -1;
+      animation: shadow 3.4s ease-in-out infinite;
+    }
+
+    .toolbar {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      display: grid;
+      grid-template-columns: repeat(8, 44px);
+      gap: 8px;
+      padding: 10px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel);
+      box-shadow: 0 18px 44px rgba(66, 44, 54, 0.14);
+      backdrop-filter: blur(16px);
+      transform: translateX(-50%);
+    }
+
+    button {
+      width: 44px;
+      height: 44px;
+      border: 1px solid rgba(76, 49, 59, 0.16);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.82);
+      color: var(--ink);
+      font-size: 20px;
+      line-height: 1;
+      cursor: pointer;
+      transition: transform 140ms ease, border-color 140ms ease, background 140ms ease;
+    }
+
+    button:hover {
+      border-color: rgba(157, 75, 124, 0.42);
+      background: #fff;
+      transform: translateY(-2px);
+    }
+
+    button.active {
+      border-color: rgba(216, 169, 61, 0.72);
+      box-shadow: inset 0 0 0 1px rgba(216, 169, 61, 0.28);
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0) rotate(-0.4deg);
+      }
+      50% {
+        transform: translateY(-14px) rotate(0.5deg);
+      }
+    }
+
+    @keyframes shadow {
+      0%, 100% {
+        transform: scaleX(0.92);
+        opacity: 0.72;
+      }
+      50% {
+        transform: scaleX(0.78);
+        opacity: 0.48;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .pet {
+        left: calc(50vw - 118px);
+        top: calc(50vh - 206px);
+        width: 236px;
+      }
+
+      .toolbar {
+        grid-template-columns: repeat(4, 44px);
+        bottom: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="stage">
+    <div class="pet" id="pet" role="img" aria-label="丛雨动作桌宠">
+      <div class="bubble" id="bubble">吾在这里。</div>
+      <img class="sprite-current" id="petSprite" src="actions/normalized_410x514/01_idle_standing.png" alt="" draggable="false" />
+      <div class="shadow" aria-hidden="true"></div>
+    </div>
+
+    <nav class="toolbar" aria-label="动作">
+      <button type="button" data-action="idle" title="待机">◇</button>
+      <button type="button" data-action="walk" title="走路">↷</button>
+      <button type="button" data-action="hover" title="漂浮">✦</button>
+      <button type="button" data-action="wave" title="挥手">⌁</button>
+      <button type="button" data-action="annoyed" title="生气">!</button>
+      <button type="button" data-action="surprised" title="惊讶">?</button>
+      <button type="button" data-action="sleepy" title="困倦">☾</button>
+      <button type="button" data-action="happy" title="开心">♡</button>
+    </nav>
+  </main>
+
+  <script>
+    const pet = document.querySelector("#pet");
+    const sprite = document.querySelector("#petSprite");
+    const bubble = document.querySelector("#bubble");
+    const buttons = [...document.querySelectorAll("[data-action]")];
+    const frameRate = 30;
+    const transitionFrames = 12;
+
+    const actions = {
+      idle: {
+        file: "actions/normalized_410x514/01_idle_standing.png",
+        className: "",
+        lines: ["吾在这里。", "今天也要好好供奉吾。"]
+      },
+      walk: {
+        file: "actions/normalized_410x514/02_walk_step.png",
+        className: "walking",
+        lines: ["带路吧。", "别走太快。"]
+      },
+      hover: {
+        file: "actions/normalized_410x514/03_hover_floating.png",
+        className: "hovering",
+        lines: ["吾可是神灵哦。", "轻飘飘的。"]
+      },
+      wave: {
+        file: "actions/normalized_410x514/04_wave.png",
+        className: "waving",
+        lines: ["喂，看到吾了吗？", "这里这里。"]
+      },
+      annoyed: {
+        file: "actions/normalized_410x514/05_annoyed_puffed_cheeks.png",
+        className: "annoyed",
+        lines: ["哼。", "才没有闹别扭。"]
+      },
+      surprised: {
+        file: "actions/normalized_410x514/06_surprised.png",
+        className: "surprised",
+        lines: ["欸？", "突然做什么啦。"]
+      },
+      sleepy: {
+        file: "actions/normalized_410x514/07_sleepy_sitting.png",
+        className: "sleepy",
+        lines: ["困了。", "稍微休息一下。"]
+      },
+      happy: {
+        file: "actions/normalized_410x514/08_clicked_happy_reaction.png",
+        className: "clicked",
+        lines: ["嘿嘿。", "这样也不错。"]
+      }
+    };
+
+    let drag = null;
+    let bubbleTimer = 0;
+    let idleTimer = 0;
+    let transitionTimer = 0;
+    let frameIndex = 0;
+    let activeAction = "idle";
+
+    Object.values(actions).forEach((action) => {
+      const img = new Image();
+      img.src = action.file;
+    });
+
+    Object.keys(actions).forEach((from) => {
+      Object.keys(actions).forEach((to) => {
+        if (from === to) return;
+        for (let i = 0; i < transitionFrames; i += 1) {
+          const img = new Image();
+          img.src = `actions/motion_transitions_30fps/${from}_to_${to}/frame_${String(i).padStart(2, "0")}.png`;
+        }
+      });
+    });
+
+    function say(action) {
+      const pool = actions[action].lines;
+      bubble.textContent = pool[Math.floor(Math.random() * pool.length)];
+      pet.classList.add("talking");
+      clearTimeout(bubbleTimer);
+      bubbleTimer = setTimeout(() => pet.classList.remove("talking"), 1700);
+    }
+
+    function applyPetClass(action) {
+      const stateClasses = ["walking", "hovering", "waving", "annoyed", "surprised", "sleepy", "clicked"];
+      pet.classList.remove(...stateClasses);
+      if (actions[action].className) {
+        pet.classList.add(actions[action].className);
+      }
+    }
+
+    function setAction(action, speak = true) {
+      if (action === activeAction) {
+        applyPetClass(action);
+        buttons.forEach((button) => {
+          button.classList.toggle("active", button.dataset.action === action);
+        });
+        if (speak) say(action);
+        return;
+      }
+      const previousAction = activeAction;
+      activeAction = action;
+      const next = actions[action];
+      clearInterval(transitionTimer);
+      pet.classList.add("transitioning");
+      applyPetClass(action);
+
+      frameIndex = 0;
+      transitionTimer = setInterval(() => {
+        if (frameIndex >= transitionFrames) {
+          clearInterval(transitionTimer);
+          sprite.src = next.file;
+          pet.classList.remove("transitioning");
+          return;
+        }
+        sprite.src = `actions/motion_transitions_30fps/${previousAction}_to_${action}/frame_${String(frameIndex).padStart(2, "0")}.png`;
+        frameIndex += 1;
+      }, 1000 / frameRate);
+
+      buttons.forEach((button) => {
+        button.classList.toggle("active", button.dataset.action === action);
+      });
+      if (speak) say(action);
+      clearTimeout(idleTimer);
+      if (action !== "idle") {
+        idleTimer = setTimeout(() => setAction("idle", false), 4200);
+      }
+    }
+
+    pet.addEventListener("pointerdown", (event) => {
+      if (event.button !== 0) return;
+      const rect = pet.getBoundingClientRect();
+      drag = {
+        x: event.clientX - rect.left,
+        y: event.clientY - rect.top
+      };
+      pet.classList.add("dragging");
+      pet.setPointerCapture(event.pointerId);
+    });
+
+    pet.addEventListener("pointermove", (event) => {
+      if (!drag) return;
+      const maxX = window.innerWidth - pet.offsetWidth;
+      const maxY = window.innerHeight - pet.offsetHeight;
+      pet.style.left = `${Math.max(0, Math.min(event.clientX - drag.x, maxX))}px`;
+      pet.style.top = `${Math.max(0, Math.min(event.clientY - drag.y, maxY))}px`;
+    });
+
+    pet.addEventListener("pointerup", (event) => {
+      if (!drag) return;
+      drag = null;
+      pet.classList.remove("dragging");
+      pet.releasePointerCapture(event.pointerId);
+      setAction("hover");
+    });
+
+    pet.addEventListener("click", () => {
+      if (drag) return;
+      setAction(activeAction === "happy" ? "annoyed" : "happy");
+    });
+
+    buttons.forEach((button) => {
+      button.addEventListener("click", () => setAction(button.dataset.action));
+    });
+
+    setAction("idle", false);
+  </script>
+</body>
+</html>
